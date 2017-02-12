@@ -4,8 +4,8 @@ El framework **PSFS** está pensado y desarrollado con el fin de facilitar la ta
 
 Para facilitar el aprendizaje del framework se seguirá el siguiente orden:
 
-* [Estructura framework](https://github.com/psfs/core/wiki/Estructura-PSFS)
-  * Directorios
+* Estructura framework
+  * [Directorios](https://github.com/psfs/core/wiki/Estructura-PSFS)
   * Clases
 * Implementación
   * Anotaciones
