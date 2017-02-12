@@ -29,7 +29,7 @@ Carpeta en la que se implementan las clases Controller
 Carpeta en la que se implementa la configuración del módulo
 
 ## Models
-Carpeta en la que se generan las clases del ORM([Propel](https://propelorm.org))
+Carpeta en la que se generan las clases del ORM([Propel](http://propelorm.org){:target="_blank"})
 * Models: Modelo o entidad relacionado con table de BD
 * Query: Clase para consulta en BD
 
