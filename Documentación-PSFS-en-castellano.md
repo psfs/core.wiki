@@ -7,8 +7,11 @@ Para facilitar el aprendizaje del framework se seguirá el siguiente orden:
 * [Estructura framework](https://github.com/psfs/core/wiki/Estructura-PSFS)
   * Directorios
   * Clases
+* Implementación
   * Anotaciones
   * Templates
   * Módulos
-* Consola
   * Comandos
+  * Api
+* Tests
+* Logging
