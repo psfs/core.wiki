@@ -37,7 +37,7 @@ Carpeta en la que se generan las clases del ORM([Propel](http://propelorm.org))
 Carpeta en la que se guarda todos los recursos estáticos del módulo
 
 ## Template
-Carpeta en la que se implementan las plantillas Twig del módulo
+Carpeta en la que se implementan las plantillas [Twig](http://twig.sensiolabs.org/) del módulo
 
 ## Test
-Carpeta en la que se implementan los tests del módulo
+Carpeta en la que se implementan los [tests](https://phpunit.de/) del módulo
